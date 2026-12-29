@@ -226,7 +226,8 @@ the game, animations, sounds and performance heat maps, and the earlier
 1. Install [QB64 Phoenix Edition](https://qb64phoenix.com) 4.7 or newer.
 2. Compile: `qb64pe -x neon-caster.bas -o neon-caster.run` (it includes
    the folders beside it; on Windows,
-   `-o neon-caster.exe`; on a Mac, `-o neon-caster-mac`). Don't call the
+   `-o neon-caster.exe`; on a Mac, `-o neon-caster-mac`). Or use the
+   `Makefile`: `make QB64PE=/path/to/qb64pe`, and `make help` for the rest. Don't call the
    program just `neon-caster`: that's the name of its folder.
 3. Run it from this folder.
 
